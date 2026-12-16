@@ -188,9 +188,9 @@ const W={
   [['lc','Leg curl liggend',3,'10–12','kg',2.5,'Heupen tegen de bank|Krul je hielen naar je billen|Langzaam terug, 3 tellen','lying leg curl'],
    ['lcs','Leg curl zittend',3,'10–12','kg',2.5,'Knieën gelijk met het draaipunt|Trek naar beneden en houd even vast|Langzaam terug','seated leg curl'],
    ['cr','Kuitheffen staand',3,'12–15','kg',2,'Op de bal van je voet op een trede|Helemaal omhoog, 1 tel vast|Helemaal zakken voor de rek','standing calf raise']],
-  [['db','Dead bug',2,'8 per kant','reps',2,'Onderrug plat op de grond|Arm en tegenovergesteld been langzaam uit|Rustig uitademen','dead bug exercise'],
-   ['pp','Pallof press',2,'10 per kant','reps',2,'Zijwaarts naast de kabel|Duw je handen recht vooruit|Laat je niet draaien','pallof press'],
-   ['sp','Zijplank',2,'20–30 s per kant','reps',5,'Elleboog onder je schouder|Heupen hoog, lijn van hoofd tot voet|Rustig blijven ademen','side plank']]]},
+  [['dr','Dumbbell row eenarmig',3,'10–12 per arm','kg',1,'Hand en knie op de bank|Trek de dumbbell naar je heup|Rug recht, niet draaien','one arm dumbbell row'],
+   ['lr','Lateral raise',3,'12–15','kg',1,'Lichte dumbbells, armen licht gebogen|Til zijwaarts tot schouderhoogte|Langzaam omlaag, schouders laag','dumbbell lateral raise'],
+   ['ar','Biceps curl + triceps pushdown',3,'10–12 van elk','kg',1,'Curl: ellebogen stil langs je lijf|Pushdown aan de kabel: strek je armen volledig|Gewicht = dumbbell van de curl','biceps curl triceps pushdown superset']]]},
  gymB:{n:'Gym B',s:'Hele lijf',t:'±45 min',warm:'5 min roeier · 10 armcirkels · 10 bridges',slots:[[['ht','Hip thrust met stang',3,'10–12','kg',2.5,'Schouderbladen op de bank, kin naar je borst|Duw door je hielen omhoog|Bovenaan 1 tel je billen aanspannen','barbell hip thrust']],
   [['rdl','Romanian deadlift',3,'10–12','kg',2,'Knieën licht gebogen, heupen naar achteren|Dumbbells langs je benen, rug recht|Stop als je hamstrings rekken, knijp je billen omhoog','dumbbell romanian deadlift']],
   [['lpd','Lat pulldown',3,'10–12','kg',2.5,'Borst omhoog, licht achterover|Trek de stang naar je bovenborst|Schouders omlaag, niet naar je oren','lat pulldown'],
@@ -205,7 +205,7 @@ const W={
   [['fc','Farmer carry',2,'30 m','kg',2,'Zware dumbbells langs je lijf|Rechtop, schouders omlaag|Rustige kleine stappen','farmer carry'],
    ['pst','Plank met schoudertik',2,'10 per kant','reps',2,'Handen onder je schouders|Heupen stil, voeten iets breder|Tik rustig je schouder aan','plank shoulder tap'],
    ['db2','Dead bug',2,'8 per kant','reps',2,'Onderrug plat|Arm en tegenovergesteld been uit|Rustig uitademen','dead bug exercise']]]},
- home:{n:'Thuis',s:'Reformer benen & billen',t:'±40 min',warm:'2 min licht footwork · 10 bridges',slots:[
+ home:{n:'Thuis',s:'Reformer benen, billen + bovenlijf',t:'±45 min',warm:'2 min licht footwork · 10 bridges',slots:[
   [['rfs','Footwork op één been, zware veer',3,'6–10 per been','rf',2,'Eén hiel midden op de bar, ander been in tafelpositie|Duw uit in 1 tel, terug in 3 tellen tegen de veer in|Bekken blijft recht, knie niet op slot','reformer single leg footwork','U'],
    ['rsq','Staande zijwaartse squat',3,'6–10','rf',2,'Eén voet op het platform, één op de carriage|Zak in een squat terwijl de carriage uitschuift|Duw door beide hielen terug omhoog','reformer standing side squat','U'],
    ['rlp','Zware leg press op je tenen',3,'6–10','rf',2,'Voetballen op de bar, hielen hoog|Duw uit en houd bovenaan 1 tel vast|4 tellen terug, niet laten klappen','reformer heavy footwork toes slow','U']],
@@ -222,6 +222,9 @@ const W={
    ['rgp','Knielende glute press',3,'6–10 per been','rf',2,'Op handen en knieën op de carriage, voet tegen het schouderblok|Duw je hiel naar achteren tot je been bijna gestrekt is|Geen holle rug, beweging komt uit je bil','reformer kneeling glute press','U']],
   [['rhc','Hamstring curl op de box',3,'8–12','rf',2,'Op je buik op de box, lussen om je enkels|Krul je hielen naar je billen|3 tellen terug, heupen blijven op de box','reformer prone hamstring curl','U'],
    ['rbh','Bridge met hielen op de bar, zware veer',3,'6–10','rf',2,'Hielen op de bar, rol je bekken hoog|Houd je bekken hoog en duw de carriage weg en terug|Langzaam terug, voel je hamstrings en billen','reformer bridging heels hamstring','U']],
+  [['rrw','Rowing achterwaarts (rug)',3,'8–12','rf',2,'Zittend, gezicht naar de voetenbar, lussen in je handen|Trek je ellebogen langs je lijf naar achteren|Schouderbladen samen, 3 tellen terug','reformer seated rowing back','U',{r:0,g:0,y:1}],
+   ['rcp','Chest press knielend (borst)',3,'8–12','rf',2,'Knielend met je rug naar de voetenbar, lussen in je handen|Duw je armen naar voren tot ze gestrekt zijn|Ribben omlaag, rustig terug','reformer kneeling chest press','U',{r:0,g:0,y:1}],
+   ['rarm','Biceps curl + triceps press (armen)',3,'10 van elk','rf',2,'Knielend of zittend, lussen in je handen|Curl: ellebogen stil, handen naar je schouders|Triceps: ellebogen hoog, armen strekken','reformer biceps curl triceps press','U',{r:0,g:0,y:1}]],
   [['rks','Knee stretches',2,'10','reps',2,'Knielend, handen op de bar, ronde rug|Duw de carriage weg met je benen|Rustig terug, buik blijft vast','reformer knee stretches'],
    ['rel','Elephant',2,'10','reps',2,'Handen op de bar, hielen tegen het schouderblok|Heupen hoog, ronde rug|Duw de carriage weg vanuit je buik','reformer elephant'],
    ['rls','Long stretch',2,'8','reps',2,'Plank met handen op de bar, voeten tegen het schouderblok|Duw weg en trek terug als één plank|Geen holle rug','reformer long stretch']]]}
@@ -377,7 +380,7 @@ const SPR=[['r','rood','#e5534b',3,3],['g','groen','#4cc38a',2,1],['y','geel','#
 const load=o=>SPR.reduce((a,x)=>a+(o[x[0]]||0)*x[3],0),cnt=o=>SPR.reduce((a,x)=>a+(o[x[0]]||0),0);
 const COMBOS=(()=>{const all=[];for(let r=0;r<=3;r++)for(let g=0;g<=1;g++)for(let y=0;y<=1;y++)if(r+g+y)all.push({r,g,y});
   all.sort((a,b)=>load(a)-load(b)||cnt(a)-cnt(b));return all.filter((o,i)=>!i||load(o)!==load(all[i-1]))})();   // per zwaarte de combinatie met de minste veren
-function spOf(e){const o=(S.sp||{})[e[0]];return o&&typeof o==='object'?o:(e[8]==='U'?{r:1,g:1,y:0}:{r:1,g:0,y:0})}
+function spOf(e){const o=(S.sp||{})[e[0]];return o&&typeof o==='object'?o:e[9]?{...e[9]}:(e[8]==='U'?{r:1,g:1,y:0}:{r:1,g:0,y:0})}
 function spStep(o,dir){const L=load(o),c=dir>0?COMBOS.find(x=>load(x)>L):[...COMBOS].reverse().find(x=>load(x)<L);return c?{...c}:o}
 const spTxt=o=>SPR.filter(x=>o[x[0]]).map(x=>o[x[0]]+' '+x[1]).join(' + ')||'geen veer';
 const spDots=o=>`<span class="sd">${SPR.flatMap(x=>Array(o[x[0]]||0).fill(`<i style="background:${x[2]}"></i>`)).join('')}</span>`;
